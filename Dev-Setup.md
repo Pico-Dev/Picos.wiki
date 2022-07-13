@@ -23,3 +23,6 @@ Windows extra steps:
 
 Set up workspace:
 - git clone https://github.com/Pico-Dev/Picos
+- cd Picos
+- git checkout indev
+- git pull
